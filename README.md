@@ -36,6 +36,7 @@ I like experimenting around with Linux and maybe a bit of homelabbing with older
 |[Oracle Data Platform 2025 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=6A6694CA843F5AF8F8812D8E7C9EB99F1D2C41AF854F8AB01676DC3E937D2F6E)|2027|
 |[Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=CCFFCA32E2EE52B38A227378A55236BB8B204A1B5F522C8A8F2DF6861F3B773B)|2027|
 |[Introduction To GitHub Concepts](https://www.datacamp.com/completed/statement-of-accomplishment/course/db932a95f54277925b223f3c59ef4a015afd4d0a?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)|-|
+|[Introduction to Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/7b3e9c67bb35748d8a733582edd585afcb0b1214?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)|-|
 
 ## Seminars
 |Seminar Attended| Date | 
